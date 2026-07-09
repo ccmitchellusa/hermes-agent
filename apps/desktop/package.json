@@ -45,7 +45,7 @@
     "fix": "npm run lint:fix && npm run fmt",
     "test:ui": "vitest run",
     "preview": "node scripts/assert-root-install.mjs && vite preview --host 127.0.0.1 --port 4174",
-    "check": "npm run typecheck && npm run test:ui && npm run test:desktop:all"
+    "check": "npm run typecheck && npm run test:ui && npm run test:desktop:all && npm run build"
   },
   "dependencies": {
     "@assistant-ui/react": "^0.12.28",
